@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthivasan | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#1a1a1a;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#0a192f;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+nav h2{
+    color:#ffffff;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#ccd6f6;
+    font-weight:500;
+    position:relative;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#0a192f,#112240);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ccd6f6;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 30px;
+    background:white;
+    color:#0a192f;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* SECTION */
+section{
+    padding:100px 8%;
+}
+
+h2{
+    color:#0a192f;
+    margin-bottom:20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* SKILLS */
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:#ffffff;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    transition:0.3s;
+    border:2px solid #0a192f;
+}
+
+.skill-box:hover{
+    background:#0a192f;
+    color:white;
+}
+
+/* CONTACT */
+.contact a{
+    display:block;
+    margin:10px 0;
+    color:#0a192f;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>Keerthivasan E</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#project">Project</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Keerthivasan</h1>
+    <p>Aspiring Software Developer | Automation Enthusiast</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>Dedicated Computer Science student with strong interest in Software Development, Automation, and Artificial Intelligence. Passionate about building efficient solutions and continuously enhancing technical expertise.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Programming Skills</h2>
+    <div class="skills-container">
+        <div class="skill-box">Python</div>
+        <div class="skill-box">Java</div>
+        <div class="skill-box">Automation</div>
+    </div>
+
+    <h2 style="margin-top:40px;">Technical Skills</h2>
+    <div class="skills-container">
+        <div class="skill-box">SQL</div>
+        <div class="skill-box">Power BI</div>
+        <div class="skill-box">Artificial Intelligence</div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>Bachelor of Computer Science and Engineering</h3>
+        <p>2023 – 2027</p>
+        <p>Panimalar Engineering College</p>
+        <p>CGPA: 8.00</p>
+        <p><strong>Relevant Coursework:</strong> OOPs, DBMS, Software Engineering</p>
+    </div>
+
+    <div class="card">
+        <h3>Higher Secondary Education</h3>
+        <p>2022 – 2023</p>
+        <p>BETHEL MATRIC HIGHER SECONDARY SCHOOL, AMBUR</p>
+        <p>Percentage: 83.5%</p>
+    </div>
+</section>
+
+<section id="project">
+    <h2>Project</h2>
+    <div class="card">
+        <h3>Automating Crypto-to-INR Conversion Using RPA for Social Impact</h3>
+        <p>Developed an automation framework that enables real-time cryptocurrency to INR conversion using RPA tools, enhancing transaction efficiency and promoting accessible digital payments.</p>
+    </div>
+
+    <h2>Internship</h2>
+    <div class="card">
+        <h3>Cloud Computing Intern</h3>
+        <p><strong>Codec Technologies Pvt. Ltd.</strong></p>
+        <p>Completed a 1-month AICTE & ICAC approved internship program from 26/05/2025 to 18/06/2025.</p>
+        <p>Gained practical exposure to cloud infrastructure concepts, deployment strategies, and hands-on implementation of cloud-based solutions. Recognized for commitment, performance, and successful completion of assigned projects.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <a href="mailto:08keerthivasan02@gmail.com"><i class="fas fa-envelope"></i> 08keerthivasan02@gmail.com</a>
+        <a href="https://github.com/keerthivasan08-02" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/keerthi-vasan-a84a07326" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+</section>
+
+</body>
+</html>
